@@ -1,0 +1,64 @@
+[
+  {
+    "label": "Xcode: Build (Debug)",
+    "command": "./scripts/zed/build.sh",
+    "args": [
+      "--project",
+      "./ZedXcodeDemo/ZedXcodeDemo.xcodeproj",
+      "--scheme",
+      "ZedXcodeDemo",
+      "--configuration",
+      "Debug",
+      "--derived-data",
+      "./.build/DerivedData"
+    ],
+    "cwd": ".",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Xcode: Run (Booted Simulator)",
+    "command": "./scripts/zed/run-ios.sh",
+    "args": [
+      "--project",
+      "./ZedXcodeDemo/ZedXcodeDemo.xcodeproj",
+      "--scheme",
+      "ZedXcodeDemo",
+      "--bundle-id",
+      "com.example.ZedXcodeDemo",
+      "--configuration",
+      "Debug",
+      "--derived-data",
+      "./.build/DerivedData"
+    ],
+    "cwd": ".",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Xcode: Test (Booted Simulator)",
+    "command": "./scripts/zed/test.sh",
+    "args": [
+      "--project",
+      "./ZedXcodeDemo/ZedXcodeDemo.xcodeproj",
+      "--scheme",
+      "ZedXcodeDemo",
+      "--derived-data",
+      "./.build/DerivedData"
+    ],
+    "cwd": ".",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Xcode: Clean DerivedData",
+    "command": "./scripts/zed/clean.sh",
+    "args": [
+      "--derived-data",
+      "./.build/DerivedData"
+    ],
+    "cwd": ".",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  }
+]

@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+.build/
+DerivedData/
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+
+# SwiftPM
+.swiftpm/
+
+# Optional local env files
+.env
+.env.*
